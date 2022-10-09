@@ -70,7 +70,7 @@ $ docker run --detach ${IMAGE_NAME}:${TAG}
 
 where `${IMAGE_NAME}` and `${TAG}` are [as you defined them before](#Docker). Use `--env=${ENV_VAR_NAME}=${ENV_VAR_VALUE}` to override a user setting with the appropriate [environment variable](#settings-overrides-in-the-environment).
 
-## Proxying using nginx
+### Proxying using nginx
 
 **Important.** If you're [proxying Libreddit through an nginx reverse proxy](https://github.com/spikecodes/libreddit/issues/122#issuecomment-782226853), add
 ```nginx
