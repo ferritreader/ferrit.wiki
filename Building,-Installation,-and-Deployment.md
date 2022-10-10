@@ -58,6 +58,8 @@ where:
 
 ## Running Ferrit
 
+By default Ferrit will listen on all addresses on port 8080 (`0.0.0.0:8080`). Use the `-a`/`--address` command-line option to bind Ferrit to a different port and address combination.
+
 ### Compiled binary
 
 Simply execute the binary.
@@ -65,10 +67,10 @@ Simply execute the binary.
 ### Docker image
 
 ```shell
-$ docker run --detach ${IMAGE_NAME}:${TAG}
+$ docker run --detach --publish=`${PORT}:8080` ${IMAGE_NAME}:${TAG}
 ```
 
-where `${IMAGE_NAME}` and `${TAG}` are [as you defined them before](#Docker). Use `--env=${ENV_VAR_NAME}=${ENV_VAR_VALUE}` to override a user setting with the appropriate [environment variable](#settings-overrides-in-the-environment).
+where `${PORT}` is the desired port on which you want Ferrit to listen for HTTP connections, and `${IMAGE_NAME}` and `${TAG}` are [as you defined them before](#Docker). Use `--env=${ENV_VAR_NAME}=${ENV_VAR_VALUE}` to override a user setting with the appropriate [environment variable](#settings-overrides-in-the-environment).
 
 ### Proxying using nginx
 
