@@ -61,7 +61,7 @@ Ferrit will only ever log post IDs if (1) it is running in debug mode; and (2) i
 * `/r/:subreddit/duplicates/:post_id`
 * `/r/:subreddit/duplicates/:post_id/:post_title`
 * `/duplicates/:post_id`
-* `/duplicates/:post_id/:title`
+* `/duplicates/:post_id/:post_title`
 
 ### Location
 
