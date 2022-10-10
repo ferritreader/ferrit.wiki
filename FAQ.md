@@ -18,7 +18,7 @@ Ferrit is a community-driven open-source project. Ferrit and Reddit maintain no 
 
 * **Ferrit is fast.** It is written in [Rust](https://rust-lang.org), a performant and memory-safe language.
 * **Ferrit is light.** The default experience requires no Javascript; Javascript is only required for HLS video playback. There are certainly no ads or tracking.
-* **Ferrit is private.** Ferrit proxies all request for Reddit content, including video and audio media. Your browser never makes direct requests to Reddit.
+* **Ferrit is private.** Ferrit proxies all request for Reddit content, including video and audio media. Your browser never makes direct requests to Reddit. See [the section on Reddit on the Privacy wiki page](https://github.com/libbacon/ferrit/wiki/Privacy#reddit) for information on the data Reddit may or will collect from visitors, and therefore why a front-end like Ferrit would be preferable.
 * **Ferrit is secure.** A strong [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) prevents any traffic between your browser and Reddit.
 
 ### What are the disadvantages to using Ferrit over Reddit?
