@@ -63,6 +63,10 @@ Ferrit will only ever log post IDs if (1) it is running in debug mode; and (2) i
 * `/duplicates/:post_id`
 * `/duplicates/:post_id/:title`
 
+### Location
+
+Ferrit collects no location data.
+
 ### Cookies
 
 Ferrit uses optional cookies to store any configured settings in the settings menu at `/settings`. These are not cross-site cookies and the cookies hold no personal data.
