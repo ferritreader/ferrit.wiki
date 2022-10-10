@@ -26,7 +26,7 @@ Ferrit is a community-driven open-source project. Ferrit and Reddit maintain no 
 While Ferrit is ideal for viewing Reddit content that is publicly available, it is not a 1-to-1 Reddit replacement for the following reasons:
 
 * **Ferrit is read-only.** Ferrit is intended for those who lurk Reddit but don't contribute. As such, there is no ability to log into Reddit and do _all_ the things on Reddit you can as a user, namely submit posts or comments.
-* **Ferrit doesn't support private or premium-only subreddits.** Ferrit cannot provide access to [subreddits that private or premium-only](https://reddit.zendesk.com/hc/en-us/articles/360060416112-What-are-public-restricted-private-and-premium-only-communities-) since they are, by definition, not public. (This restriction does not apply to "quarantined" subreddits, to which Ferrit *does* provide access.)
+* **Ferrit doesn't support private or premium-only subreddits.** Ferrit cannot provide access to [subreddits that are private or premium-only](https://reddit.zendesk.com/hc/en-us/articles/360060416112-What-are-public-restricted-private-and-premium-only-communities-) since they are, by definition, not public. (This restriction does not apply to "quarantined" subreddits, to which Ferrit *does* provide access.)
 * **Ferrit does not archive deleted, removed, or banned Reddit content.** Ferrit does not host any content, so it cannot provide access to content that no longer exists on Reddit.
 
 ### What is Ferrit's relationship to Libreddit?
