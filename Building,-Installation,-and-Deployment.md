@@ -128,7 +128,7 @@ Environment variables that control a user's default settings begin with `FERRIT_
 
 | Name | Legal values | Default value |
 |-|-|-|
-| `FERRIT_DEFAULT_THEME` | `["system", "light", "dark", "black", "dracula", "nord", "laserwave", "violet", "gold", "rosebox"]` | `system`      |
+| `FERRIT_DEFAULT_THEME` | `["system", "light", "dark", "black", "dracula", "nord", "laserwave", "violet", "gold", "rosebox", "doomone"]` | `system`      |
 | `FERRIT_DEFAULT_FRONT_PAGE` | `["default", "popular", "all"]` | `default` |
 | `FERRIT_DEFAULT_LAYOUT` | `["card", "clean", "compact"]` | `card` |
 | `FERRIT_DEFAULT_WIDE` | `["on", "off"]` | `off` |
