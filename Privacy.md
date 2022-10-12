@@ -47,7 +47,7 @@ For transparency, this section documents the ways Ferrit handles user privacy.
 
 In production (when running the binary or hosting with Docker), Ferrit logs nothing. When debugging (running from source without `--release`, henceforth "debug mode"), Ferrit logs post IDs fetched to aid with troubleshooting.
 
-Ferrit will only ever log post IDs if (1) it is running in debug mode; and (2) if the user requests to view (a) the comments or duplicates page for a post, or (b) a specific comment in a post's comment thread. Concretely, this means Ferrit logs post IDs only whenever a user makes an HTTP GET to any one of these endpoints:
+Ferrit will only ever log post IDs if (1) it is running in debug mode; and (2) if the user requests to view (a) the comments or duplicates page for a post, or (b) a specific comment in a post's comment thread. Concretely, this means Ferrit, in and only in debug mode, logs post IDs only whenever a user makes an HTTP GET to any one of these endpoints:
 
 * `/:post_id`
 * `/r/:subreddit/comments/:post_id`
