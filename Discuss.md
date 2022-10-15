@@ -1,10 +1,12 @@
-## Matrix room
+## Official Channels
+
+Any other forum for discussing Ferrit beyond those listed in this section is unofficial and not endorsed by this project. The Ferrit maintainers are not responsible for any content posted on unofficial forums.
+
+### Matrix room
 
 The main and official space to discuss Ferrit is [the Ferrit room on Matrix](https://matrix.to/#/#ferrit:matrix.org).
 
-Any other forum for discussing Ferrit is unofficial and not endorsed by this project. The Ferrit maintainers are not responsible for any content posted on unofficial forums.
-
-## GitHub discussions
+### GitHub discussions
 
 The [Ferrit repository discussion room](https://github.com/ferritreader/ferrit/discussions) will host announcements as well as calls for feature requests.
 
