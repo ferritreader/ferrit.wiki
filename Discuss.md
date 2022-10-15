@@ -1,4 +1,4 @@
-## Official Channels
+## Official Forums
 
 Any other forum for discussing Ferrit beyond those listed in this section is unofficial and not endorsed by this project. The Ferrit maintainers are not responsible for any content posted on unofficial forums.
 
