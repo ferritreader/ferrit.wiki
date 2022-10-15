@@ -49,6 +49,8 @@ Thus, my fork of Libreddit needed a new name. As such, I chose the name _Ferrit_
 
 An earlier version of this project was _libbacon_, but I grew to dislike that name and made Ferrit the name of the project on October 9, 2022.
 
+By pure coincidence, "Ferrit" is one letter removed from the name of the Rust mascot, [Ferris](https://rustacean.net/). "Ferris" might have been a subconscious influence but the resemblance was and is not deliberate.
+
 ## Downloading and hosting Ferrit
 
 ### I host a Libreddit instance. Can I use Ferrit as a drop-in-replacement?
