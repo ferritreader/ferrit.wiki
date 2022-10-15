@@ -72,4 +72,4 @@ Almost. Nearly all functionality remains the same, but the environment variables
 
 ### What is the best way to get in contact with the community?
 
-We will set up a Matrix server soon. In the meanwhile, the lead developer [Daniel-Valentine](https://github.com/Daniel-Valentine) is active on the [Libreddit Matrix server](https://matrix.to/#/#libreddit:kde.org).
+See the page [Discuss](https://github.com/ferritreader/ferrit/wiki/Discuss).
