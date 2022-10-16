@@ -5,9 +5,19 @@
 
 ## Obtaining Ferrit
 
-### Releases
+### Docker images
 
-Release v0.1.0 is coming soon. In the meanwhile, you can follow the instructions below to deploy Ferrit. We recommend against hosting an instance of Ferrit until v0.1.0 is out.
+The latest release is available as a Docker image for AMD64 hosts. To download this image, simply run:
+
+```shell
+$ docker pull ferritreader/ferrit:latest
+```
+
+ARM and ARMv7 builds are planned for releases v0.1.1 and beyond.
+
+### Binaries
+
+Binaries for various platforms can be found on [the page for each release](https://github.com/ferritreader/ferrit/releases).
 
 ## Building Ferrit 
 
