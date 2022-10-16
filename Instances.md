@@ -1,1 +1,11 @@
-_Coming soon..._
+## Machine-Readable List
+
+Check out [ferritreader/ferrit-instances](https://github.com/ferritreader/ferrit-instances) for an up-to-date, machine-readable list of live Ferrit instances. The list in question is the file [`instances.json`](https://github.com/ferritreader/ferrit-instances/blob/master/instances.json) ([raw file](https://github.com/ferritreader/ferrit-instances/raw/master/instances.json)). For the schema governing the JSON, see [`instances-schema.json`](https://github.com/ferritreader/ferrit-instances/blob/master/instances-schema.json) ([raw file](https://github.com/ferritreader/ferrit-instances/raw/master/instances-schema.json)).
+
+## Table
+
+This table is updated periodically, but not guaranteed to be up-to-date. See the section above for a reliable list.
+
+|URL|Location|Behind Cloudflare?|Comment|
+|-|-|-|-|
+|https://fr.vern.cc|:canada: CA|:x: no||
