@@ -6,6 +6,9 @@ Check out [ferritreader/ferrit-instances](https://github.com/ferritreader/ferrit
 
 This table is updated periodically, but not guaranteed to be up-to-date. See the section above for a reliable list.
 
-|URL|Location|Behind Cloudflare?|Comment|
-|-|-|-|-|
-|https://fr.vern.cc|:canada: CA|:x: no||
+|URL|Network|Location|Behind Cloudflare?|Comment|
+|-|-|-|-|-|
+|https://fr.vern.cc|WWW|:canada: CA|:x: no||
+|http://fr.vernccvbvyi5qhfzyqengccj7lkove6bjot2xhh5kajhwvidqafczrad.onion|Tor|:canada: CA|:x: no||
+|http://ferrit.vernccvbvyi5qhfzyqengccj7lkove6bjot2xhh5kajhwvidqafczrad.onion|Tor|:canada: CA|:x: no||
+|http://vernchoyi4qjf6sz5vi57sskoelw5lsf53u62i5uvktzpa6sxv3a.b32.i2p|I2P|:canada: CA|:x: no||
