@@ -68,7 +68,7 @@ where:
 
 ## Running Ferrit
 
-By default Ferrit will listen on all addresses on port 8080 (`0.0.0.0:8080`). Use the `-a`/`--address` command-line option to bind Ferrit to a different port and address combination.
+By default Ferrit will listen on all addresses on port 8080 (`0.0.0.0:8080`). Use the `-a`/`--address` command-line option to bind Ferrit to a different address and `-p`/`--port` to a different port.
 
 ### Compiled binary
 
@@ -81,6 +81,28 @@ $ docker run --detach --publish=${PORT}:8080 ${IMAGE_NAME}:${TAG}
 ```
 
 where `${PORT}` is the desired port on which you want Ferrit to listen for HTTP connections, and `${IMAGE_NAME}` and `${TAG}` are [as you defined them before](#Docker). Use `--env=${ENV_VAR_NAME}=${ENV_VAR_VALUE}` to override a user setting with the appropriate [environment variable](#settings-overrides-in-the-environment).
+
+### Docker compose
+
+Adapt the `docker-compose.yml` below to your needs. This file defines a basic service running, with a periodic health-check to make sure Ferrit is still active.
+
+```yaml
+version: "3.8"
+
+services:
+  web:
+    image: ferritreader/ferrit:latest
+    restart: always
+    container_name: ferrit
+    ports:
+      - 8080:8080
+    environment:
+      - FERRIT_DEFAULT_THEME=gold
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "--tries=1", "http://localhost:8080/settings"]
+      interval: 5m
+      timeout: 3s
+```
 
 ### Proxying using nginx
 
