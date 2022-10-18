@@ -1,6 +1,6 @@
-### Important notes
-* Some content in this FAQ is adapted from the [libreddit README](https://github.com/spikecodes/libreddit/blob/57d304161b3af6bee4ff849f39d80e7a6d020510/README.md) as it had existed on June 24, 2022.
-* Content is currently in flux. More information will be added to the wiki in anticipation of the release of v0.1.0.
+### Important note
+
+Some content in this FAQ is adapted from the [libreddit README](https://github.com/spikecodes/libreddit/blob/57d304161b3af6bee4ff849f39d80e7a6d020510/README.md) as it had existed on June 24, 2022.
 
 ***
 
