@@ -106,7 +106,7 @@ services:
 
 ### Proxying using nginx
 
-**Important.** If you're [proxying Libreddit through an nginx reverse proxy](https://github.com/spikecodes/libreddit/issues/122#issuecomment-782226853), add
+**Important.** If you're [proxying Ferrit through an nginx reverse proxy](https://github.com/spikecodes/libreddit/issues/122#issuecomment-782226853), add
 ```nginx
 proxy_http_version 1.1;
 ```
