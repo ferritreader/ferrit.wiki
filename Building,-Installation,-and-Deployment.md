@@ -12,7 +12,7 @@ The latest release is available as a Docker image for AMD64 hosts. To download t
 $ docker pull ferritreader/ferrit:latest
 ```
 
-ARM and ARMv7 builds are planned for releases v0.1.1 and beyond.
+ARM and ARMv7 images are planned for releases v0.1.1 and beyond.
 
 ### Binaries
 
