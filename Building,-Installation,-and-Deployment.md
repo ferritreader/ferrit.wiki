@@ -1,7 +1,6 @@
-### Important notes
+### Important note
 
-* Some content in this FAQ is adapted from the [libreddit README](https://github.com/spikecodes/libreddit/blob/57d304161b3af6bee4ff849f39d80e7a6d020510/README.md) as it had existed on June 24, 2022.
-* Details on how to obtain releases of Ferrit are coming soon.
+Some content in this FAQ is adapted from the [libreddit README](https://github.com/spikecodes/libreddit/blob/57d304161b3af6bee4ff849f39d80e7a6d020510/README.md) as it had existed on June 24, 2022.
 
 ## Obtaining Ferrit
 
