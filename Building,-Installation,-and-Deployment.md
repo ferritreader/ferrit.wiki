@@ -175,3 +175,11 @@ For example, to set the default user theme to "dark" and enable wide view:
 ```shell
 $ FERRIT_DEFAULT_WIDE=on FERRIT_DEFAULT_THEME=dark ferrit
 ```
+
+## Instance configuration
+
+These environment variables control Ferrit settings that cannot be changed by a user. A variable whose default value is _(undefined)_ means that the setting is not activated unless the environment variable is defined.
+
+| Name | Versions | Legal values | Default value |
+|-|-|-|-|
+| `FERRIT_SFW_ONLY` | since v0.1.1, or commit [`8906b66`](https://github.com/ferritreader/ferrit/commit/8906b66cb316d4f42a96a16871087eabeed1fffb) | any | _(undefined)_ |
