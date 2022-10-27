@@ -12,6 +12,8 @@ This table is updated periodically, but not guaranteed to be up-to-date. See the
 |https://fr.matthew.science|WWW|:us: US|:x: no||
 |https://fr.odyssey346.dev|WWW|:fr: FR|:x: no||
 |https://ferrit.drivet.xyz|WWW|:fr: FR|:x: no||
+|https://snoo.habedieeh.re|WWW|:canada: CA|:x: no||
 |http://fr.vernccvbvyi5qhfzyqengccj7lkove6bjot2xhh5kajhwvidqafczrad.onion|Tor|:canada: CA|:x: no||
 |http://ferrit.vernccvbvyi5qhfzyqengccj7lkove6bjot2xhh5kajhwvidqafczrad.onion|Tor|:canada: CA|:x: no||
+|http://snoo.habeehrhadazsw3izbrbilqajalfyqqln54mrja3iwpqxgcuxnus7eid.onion|WWW|:canada: CA|:x: no|onion of snoo.habedieeh.re|
 |http://vernchoyi4qjf6sz5vi57sskoelw5lsf53u62i5uvktzpa6sxv3a.b32.i2p|I2P|:canada: CA|:x: no||
