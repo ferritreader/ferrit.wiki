@@ -61,7 +61,7 @@ Almost. Nearly all functionality remains the same, but the environment variables
 
 ### How can I contribute?
 
-* [Open an issue](https://github.com/libbacon/ferrit/issues/new/choose) to request a new feature or open a bug.
+* [Open an issue](https://github.com/ferritreader/ferrit/issues/new/choose) to request a new feature or open a bug.
 * Open a PR to contribute to the code base.
 
 ### Do you accept donations?
