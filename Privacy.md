@@ -41,7 +41,7 @@ Reddit's [cookie notice](https://www.redditinc.com/policies/cookies) documents t
 
 ## Ferrit
 
-For transparency, this section documents the ways Ferrit handles user privacy.
+For transparency, this section documents the ways Ferrit handles user privacy as of version v0.1.0.
 
 ### Logging
 
