@@ -1,0 +1,1 @@
+With the resumption of development on [Libreddit](https://github.com/libreddit/libreddit), Ferrit is discontinued.
